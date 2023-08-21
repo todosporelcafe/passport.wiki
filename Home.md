@@ -1,6 +1,6 @@
 # Bienvenidos al Pasaporte de Todos por el Café
 
-## Antecedentes 
+## Antecedentes
 
 A partir de una propuesta incentivada por el colectivo cafetero llamado *"Todos por el Café"*, se creó el **Pasaporte de Café**. Su finalidad es fortalecer el consumo y la comunidad cafetera, involucrando a todos, desde los agricultores hasta los baristas de las barras en cada uno de los lugares que forman parte del pasaporte.
 
@@ -28,8 +28,11 @@ Se propone una aplicación web con la finalidad de brindarle una experiencia nue
 - Sugerencias por cafeterías no visitadas
 - Calificación de la barra (usuario)
 - Calificación de cliente (barista)
+- Red social de usuarios
+- Registro de baristas
+- Consulta de baristas
 
-## Justificación 
+## Justificación
 
 Actualmente, existe un importante vacío de métricas y datos sobre los usuarios que adquieren el Pasaporte del Café, lo que limita la capacidad de comprender sus preferencias, patrones de consumo y necesidades específicas.
 
@@ -46,4 +49,3 @@ Para lograr este propósito, se plantean los siguientes objetivos específicos:
 2. **Incentivar la visita a diferentes cafeterías**: Se promoverá activamente la visita a una amplia variedad de cafeterías en el colectivo mediante un programa de recompensas y beneficios por la acumulación de visitas. Esta estrategia motivará a los usuarios a explorar nuevas opciones y ampliar su experiencia en el mundo del café.
 
 3. **Crear estadísticas y métricas de los usuarios**: Las estadísticas y datos recopilados servirán como herramienta de análisis para el colectivo *Todos por el cafe*. Se podrán identificar tendencias de consumo, áreas de oportunidad y mejoras en la oferta de productos y servicios.
-
