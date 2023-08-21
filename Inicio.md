@@ -15,34 +15,20 @@ Se propone una aplicación web con la finalidad de brindarle una experiencia nue
 
 ### Funcionalidades principales
 
-- **Registro de usuario**: Permitir a los usuarios crear una cuenta proporcionando datos claves como nombre, correo electrónico, teléfono, fecha de nacimiento y dirección.
-
-- **Perfil público de barra**: Cada cafetería asociada tendrá un perfil público que mostrará información relevante, como ubicación, horario de atención, especialidades de café y reseñas de clientes anteriores.
-
-- **Identificación (login) del usuario**: Implementar un sistema de inicio de sesión para que los usuarios puedan acceder a su cuenta personal y a las funcionalidades personalizadas.
-
-- **Recuperación de contraseña**: Ofrecer una opción para que los usuarios puedan restablecer su contraseña en caso de olvido.
-
-- **Registro de visitas por cafetería**: Permitir a los usuarios registrar y llevar un historial de todas sus visitas a las diferentes cafeterías del colectivo.
-
-- **Recompensa por acumulación de visitas**: Implementar un programa de lealtad que recompense a los usuarios con puntos o sellos por cada visita realizada. Estos puntos se pueden canjear por beneficios especiales, como descuentos o bebidas gratuitas.
-
-- **Recompensas por cumpleaños**: Ofrecer recompensas especiales o descuentos a los usuarios en su cumpleaños como muestra de agradecimiento y fomento de la fidelidad.
-
-- **Envío de sugerencias al usuario a través del correo**: Enviar correos electrónicos periódicos con sugerencias personalizadas de cafeterías y preparaciones de café basadas en las preferencias del usuario y sus visitas anteriores.
-
-- **Sugerencias por mensajes**: Implementar un sistema de mensajería interna donde los usuarios puedan recibir recomendaciones y promociones exclusivas directamente en la plataforma.
-
-- **Sugerencias de sitios cercanos**: Proporcionar al usuario recomendaciones de cafeterías cercanas a su ubicación actual para fomentar visitas espontáneas.
-
-- **Sugerencias por cafeterías no visitadas**: Ofrecer sugerencias de cafeterías que el usuario aún no ha visitado, para que pueda ampliar su experiencia y descubrir nuevos lugares.
-
-- **Calificación de la barra (usuario)**: Permitir a los usuarios calificar y dejar reseñas sobre la calidad del café, el ambiente y el servicio en las cafeterías que han visitado.
-
-- **Calificación de cliente (barista)**: Brindar la opción a los baristas de las cafeterías de calificar y dejar comentarios sobre sus interacciones con los clientes.
-
-- **Vista**: Web responsiva
-
+- Registro de pasaporte
+- Barras visitadas
+- Perfil público de barra
+- Identificación (login) del usuario
+- Recuperación de contraseña
+- Registro de visitas por cafetería
+- Recompensa por acumulación de visitas(descuentos o bebidas gratuitas).
+- Recompensas por cumpleaños
+- Envío de sugerencias al usuario a través del correosus visitas anteriores.
+- Sugerencias por mensajes
+- Sugerencias de sitios cercanos
+- Sugerencias por cafeterías no visitadas
+- Calificación de la barra (usuario)
+- Calificación de cliente (barista)
 
 ## Justificación 
 
