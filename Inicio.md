@@ -8,10 +8,9 @@ El objetivo del pasaporte es brindarle al consumidor la oportunidad de recorrer 
 
 (Agregar el proximo lanzamiento para septiembre)
 
-
 ## Planteamiento
 
-Se propone una aplicación web con la finalidad de brindarle una experiencia nueva al consumidor. La aplicación se centrará en ofrecer sugerencias personalizadas, llevar un registro electrónico de todas las visitas del consumidor y proponer opciones dentro del "Pasaporte de Café", proporcionando así opciones cercanas y variadas que incentiven el flujo en las diferentes cafeterías.
+Se propone una aplicación web con la finalidad de brindarle una experiencia nueva al consumidor. La aplicación se centrará en ofrecer sugerencias personalizadas, llevar un registro electrónico de todas las visitas del consumidor y proponer ofertas dentro del "Pasaporte de Café", dando así opciones cercanas y variadas que incentiven el flujo en las diferentes cafeterías.
 
 ### Funcionalidades principales
 
