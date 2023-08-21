@@ -15,3 +15,4 @@ De tal manera que pueda empezar a beneficiarme de las ofertas del colectivo
     - Correo
     - Número celular
     - Foto del pasaporte
+    - Contraseña simple
