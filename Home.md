@@ -14,10 +14,10 @@ Se propone una aplicación web con la finalidad de brindarle una experiencia nue
 
 ### Funcionalidades principales
 
-- Registro de pasaporte
-- Barras visitadas
-- Perfil público de barra
-- Identificación (login) del usuario
+- [Registro de pasaporte](https://github.com/todosporelcafe/passport/wiki/Registro-de-pasaporte)
+- [Listado de barras](https://github.com/todosporelcafe/passport/wiki/Listado-de-barras)
+- [Perfil público de barra](https://github.com/todosporelcafe/passport/wiki/Perfil-publico-de-barra)
+- [Identificación (login) del usuario](https://github.com/todosporelcafe/passport/wiki/Identificacion-de-usuario)
 - Recuperación de contraseña
 - Registro de visitas por cafetería
 - Recompensa por acumulación de visitas(descuentos o bebidas gratuitas).
