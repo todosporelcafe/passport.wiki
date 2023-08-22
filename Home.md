@@ -18,7 +18,7 @@ Se propone una aplicación web con la finalidad de brindarle una experiencia nue
 - [Listado de barras](https://github.com/todosporelcafe/passport/wiki/Listado-de-barras)
 - [Perfil público de barra](https://github.com/todosporelcafe/passport/wiki/Perfil-publico-de-barra)
 - [Identificación (login) del usuario](https://github.com/todosporelcafe/passport/wiki/Identificacion-de-usuario)
-- Recuperación de contraseña
+- [Recuperación de contraseña](https://github.com/todosporelcafe/passport/wiki/Recuperacion-de-contrasena)
 - Registro de visitas por cafetería
 - Recompensa por acumulación de visitas(descuentos o bebidas gratuitas).
 - Recompensas por cumpleaños
