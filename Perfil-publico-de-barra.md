@@ -14,3 +14,5 @@ De tal manera que me permita conocer los datos esenciales de dicha barra
     - Dirección
     - 3 Fotos destacadas
     - Logo
+    - Horarios de atención
+    - Cafés por estados
