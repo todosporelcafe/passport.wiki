@@ -20,7 +20,7 @@ Se propone una aplicación web con la finalidad de brindarle una experiencia nue
 - [Identificación (login) del usuario](https://github.com/todosporelcafe/passport/wiki/Identificacion-de-usuario)
 - [Recuperación de contraseña](https://github.com/todosporelcafe/passport/wiki/Recuperacion-de-contrasena)
 - [Registro de visita del cliente(Usuario)](https://github.com/todosporelcafe/passport/wiki/Registro-de-visita-del-cliente(Usuario))
-- Registro de visita del cliente(Barista)
+- [Registro de visita del cliente(Barista)] (https://github.com/todosporelcafe/passport/wiki/Registro-de-visita-del-cliente(Barista))
 - Recompensa por acumulación de visitas(descuentos o bebidas gratuitas).
 - Recompensas por cumpleaños
 - Envío de sugerencias al usuario a través del correosus visitas anteriores.
